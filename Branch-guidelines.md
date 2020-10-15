@@ -1,7 +1,7 @@
 Every task, feature, bugfix, etc. should have its own branch created, branched out from staging on the latest possible commit. Newly added code is committed to the feature branch, which then should be made into a PR to the staging branch.
 
 Image:
-![image](https://i.imgur.com/rydvfvh.png)
+![image](https://i.imgur.com/G6nRxyu.png)
 
 Other than that, this repository has 3 main branches:
 * main
