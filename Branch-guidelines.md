@@ -1,20 +1,12 @@
-Every task, feature, bugfix, etc. should have its own branch created, branched out from staging on the latest possible commit. Newly added code is committed to the feature branch, which then should be made into a PR to the staging branch.
-
-Image:
-![image](https://i.imgur.com/G6nRxyu.png)
-
-Other than that, this repository has 3 main branches:
-* main
-* staging
-* gh-pages
+Every task, feature, bugfix, etc. should have its own branch created, branched out from main on the latest possible commit. Newly added code is committed to a feature branch, which then should be made into a PR to the main branch.
 
 # Main branch
 
-The main branch contains the latest non-built react code. It has passed all tests in the staging environment and is approved by all members. Every PR that is approved to this branch is automatically built and deployed to production environment.
+The main branch contains the latest non-built react code. It has passed all linting checks and code review and is deployed on github pages for general testing and review. This is the development branch.
 
-# Staging branch
+# Release branch
 
-Staging branch is used to deploy and test code. This is the active development branch where all code is pushed to. Upon commit to this branch, GH Action is triggered to build the application and deploy it for testing on the github pages link.
+Every time we are sure features are tested and behaving as required, we merge the main branch to the release branch, which is the built to the production environment, ready to be shown to stakeholders.
 
 
 # gh-pages branch
