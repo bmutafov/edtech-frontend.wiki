@@ -1,18 +1,24 @@
 To contribute to the repository you should follow the guidelines:
 
-1. Open an issue, explaining what you have to do - essentially what is your task/goal. Make sure to link the project board when making the issue, so GitHub automatically changes the issue's status in the board.
+## Open an issue 
+When opening a new issue for a bug/feature, explain what has to be done or what the problem is. Make sure to link the project board when making the issue, so GitHub automatically changes the issue's status in the board and so we can follow the progress on different issues more easily.
 
 ![image](https://i.imgur.com/tW60aGP.png)
 
-2. Create a new branch from the **staging** branch. 
+## Create a new branch from the main branch
+Before starting your work on the code, make sure to branch out from the latest main branch.
 
-3. Commit your code there.
+## Commit your code there
+Make small and understandable commits to the feature branch you just created
 
-4. Push your branch.
+## Push your branch
+Try to make your pull requests smaller so the code review is easier. This can be more easily managed by making issues on smaller matters (e.g. **NOT** Make homepage, but **YES** Implement headerbar)
 
-5. Create a pull request to **staging** branch.
+## Create a pull request to main branch
+When you push your branch GitHub will suggest to make a PR to main. Do it, explaining shortly what have you done.
 
-6. In the description, you should write one of the following keywords, depending on which matches to the situation the best, followed by the issues number (#).
+## Link PR to ISSUE
+In the description, you should write one of the following keywords, depending on which matches to the situation the best, followed by the issues number (#).
 * close
 * closes
 * closed
@@ -25,4 +31,6 @@ To contribute to the repository you should follow the guidelines:
 
 Examples: fix #21; close #99; resolves #2
 
-7. Make pull request
+## Make pull request
+
+Make your pull request
